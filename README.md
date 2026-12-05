@@ -7,7 +7,7 @@ Welcome to my central hub for the **Programming for AI** course! This repository
 ## ⚡ Quick Navigation
 
 * 📂 **[Assignment 01](./Assignment-01)** — Core Logic & Data Handling Pipelines
-* 📂 **[Assignment 02](./Assignment-02)** — Sales Data Exploratory Analysis (Sample Superstore)
+* 📂 **[Assignment 02](./Assignment-no-02)** — Sales Data Exploratory Analysis (Sample Superstore)
 
 ---
 
