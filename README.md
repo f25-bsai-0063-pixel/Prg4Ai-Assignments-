@@ -6,8 +6,8 @@ Welcome to my central hub for the **Programming for AI** course! This repository
 
 ## ⚡ Quick Navigation
 
-* 📂 **[Assignment 01](./Assignment-01)** — Core Logic & Data Handling Pipelines
-* 📂 **[Assignment 02](./Assignment-no-02)** — Sales Data Exploratory Analysis (Sample Superstore)
+* 📂 **[Assignment 01](./Assignment%2001)** — Core Logic & Data Handling Pipelines
+* 📂 **[Assignment 02](./Assignment%20no%202)** — Sales Data Exploratory Analysis (Sample Superstore)
 
 ---
 
@@ -76,9 +76,9 @@ An exploratory data analysis (EDA) of the **Sample Superstore** retail dataset (
 
 > ⚠️ Patterns shown are associations in observational data, not proof of cause.
 
-#### 📊 Files in `Assignment-02`
+#### 📊 Files in `Assignment no 2`
 
-* 📓 **`Superstore_Analysis-v3-clean.ipynb`** ── Full analysis notebook with all calculations and charts.
+* 📓 **`Superstore_Analysis-v2.ipynb`** ── Full analysis notebook with all calculations and charts.
 * 📄 **`Sample_Superstore.csv`** ── Original dataset.
 * 📄 **`Superstore_Cleaned.csv`** ── Cleaned dataset with the added columns.
 * 📝 **`Superstore_Business_Report-v2.docx`** ── Business report with insights, recommendations, limitations, and reflection.
@@ -93,7 +93,7 @@ An exploratory data analysis (EDA) of the **Sample Superstore** retail dataset (
 Clone the repository to your local machine:
 
 ```bash
-git clone https://github.com/<your-username>/Prg4Ai-Assignments.git
+git clone https://github.com/f25-bsai-0063-pixel/Prg4Ai-Assignments.git
 cd Prg4Ai-Assignments
 ```
 
@@ -117,9 +117,9 @@ Install the required libraries, create the `charts` folder, and open the noteboo
 
 ```bash
 pip install pandas matplotlib seaborn jupyter
-cd Assignment-02
+cd "Assignment no 2"
 mkdir charts
-jupyter notebook Superstore_Analysis-v3-clean.ipynb
+jupyter notebook Superstore_Analysis-v2.ipynb
 ```
 
 Run all cells from top to bottom. Charts are saved into `charts/` and the cleaned dataset is saved as `Superstore_Cleaned.csv`.
